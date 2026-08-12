@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Nomes</title>
+    <script src="script.js"></script>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+        .container {
+            max-width: 500px;
+            background: rgb(255, 200, 227);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        input {
+            padding: 8px;
+            width: 60%;
+            margin-right: 10px;
+            border: 1px solid #ff0084;
+            border-radius: 4px;
+        }
+        button {
+            padding: 8px 12px;
+            cursor: pointer;
+            background-color: #ff00b7;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+        button:hover {
+            background-color: #ff00b7;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .resultado {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Gerenciador de Nomes</h2>
+
+    <!-- Requisito 1: Inserir Nomes -->
+    <div class="section">
+        <h3>1. Inserir Nome</h3>
+        <input type="text" id="inputNome" placeholder="Digite um nome...">
+        <button onclick="adicionarNome()">Adicionar</button>
+    </div>
+
+    <!-- Requisito 2: Listar todos os nomes -->
+    <div class="section">
+        <h3>2. Lista de Nomes</h3>
+        <button onclick="listarNomes()">Listar Todos</button>
+        <ul id="listaNomesVisual"></ul>
+    </div>
+
+    <!-- Requisito 3: Buscar por um nome específico -->
+    <div class="section">
+        <h3>3. Buscar Nome</h3>
+        <input type="text" id="inputBusca" placeholder="Nome para buscar...">
+        <button onclick="buscarNome()">Buscar</button>
+        <div id="resultadoBusca" class="resultado"></div>
+    </div>
+</div>
+</body>
+</html>
